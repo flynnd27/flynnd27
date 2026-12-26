@@ -32,15 +32,12 @@ I have spent more than 30 years leading enterprise transformation across federal
 Clients answer once, and an authorized firm works from one organized, dated record.
 - **Decision that shaped it:** access is denied by default, so working at a firm never opens a case by itself.
 - **Business result:** one platform now supports two products in two markets.
-- **Partnership:** built with Matt Bassham, CTO. I lead product and architecture.
-- **[Read the case study](divfolio-case-study.md)**
 - *Live, with accounts open. Payments are not yet switched on.*
 
 ### [ElderFolio](https://www.elderfolio.com): a clear next step for families
 Step-by-step help after a death, and for planning ahead.
 - **Decision that shaped it:** useful before sign-up. About 30 tools and 68 articles are free, with no account.
 - **Business result:** a second product launched on the DivFolio platform rather than from a blank page.
-- **Partnership:** built with Matt Bassham, CTO. I lead product and architecture.
 - *Live as a free beta. Paid plans are not open yet.*
 
 ### [Mission Intelligence Systems](https://www.missionintelsystems.com): why good strategy stalls
